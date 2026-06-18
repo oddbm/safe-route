@@ -1,6 +1,6 @@
 # 🛡 Safe Route — Citizen-Powered Nighttime Safety Navigation
 
-> Python Course Individual Project | Streamlit + Pandas + CSV + Folium
+> Chung-ang University College of Art & Technology Advanced Programming Solo Project "Safe Route"
 
 ---
 
