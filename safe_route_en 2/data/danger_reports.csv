@@ -1,0 +1,16 @@
+id,latitude,longitude,category,description,timestamp,severity,location_name
+1,35.8157,127.1530,Poor Lighting,Street light is broken near the alley; area is very dark,2024-01-15 22:30:00,3,Seohak-dong Wansan-gu
+2,35.8124,127.1489,Narrow Alley,Narrow alley behind the hanok houses with almost no pedestrians,2024-01-16 23:15:00,4,Pungnam-dong Wansan-gu
+3,35.8141,127.1465,Intoxicated Persons,Area near the bar street frequently has intoxicated people,2024-01-17 21:00:00,3,Gosa-dong Wansan-gu
+4,35.8203,127.1287,No CCTV,This block near the market has no CCTV coverage,2024-01-18 20:45:00,2,Seonosong-dong Wansan-gu
+5,35.8095,127.1512,Crime Incident,Pickpocketing incident reported near the hanok village entrance,2024-01-19 22:00:00,5,Gyo-dong Wansan-gu
+6,35.8267,127.1489,Poor Lighting,Street light malfunction near the riverside path,2024-01-20 23:30:00,3,Jungang-dong Wansan-gu
+7,35.8312,127.1095,Narrow Alley,Quiet side street with few people near the university,2024-01-21 21:30:00,2,Hyoja-dong Wansan-gu
+8,35.8088,127.1548,Intoxicated Persons,Restaurant district; many intoxicated people at night,2024-01-22 23:00:00,4,Pungnam-dong Wansan-gu
+9,35.8389,127.1356,Crime Incident,Bicycle theft reported near the residential complex,2024-01-23 20:00:00,4,Geumam-dong Wansan-gu
+10,35.8420,127.1289,No CCTV,Blind spot inside alley near the school with no CCTV,2024-01-24 22:15:00,2,Samcheon-dong Wansan-gu
+11,35.8458,127.1502,Poor Lighting,Insufficient lighting inside Deokjin Park,2024-01-25 21:45:00,3,Geumam-dong Deokjin-gu
+12,35.8512,127.1278,Crime Incident,History of an assault incident near the bus terminal,2024-01-26 23:45:00,5,Songcheon-dong Deokjin-gu
+13,35.8073,127.1442,Narrow Alley,"Narrow, dark residential alley behind the hanok village",2024-01-27 22:00:00,3,Gyo-dong Wansan-gu
+14,35.8245,127.1467,Intoxicated Persons,Karaoke district; intoxicated people late at night,2024-01-28 00:30:00,3,Jungang-dong Wansan-gu
+15,35.8478,127.1198,No CCTV,Blind spot behind the commercial street with no surveillance,2024-01-29 21:00:00,2,Inhu-dong Deokjin-gu

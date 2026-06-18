@@ -1,0 +1,16 @@
+id,name,latitude,longitude,type
+1,Jeonju Hanok Village,35.8157,127.1530,landmark
+2,Jeonju Station,35.8447,127.1148,station
+3,Jeonju City Hall,35.8245,127.1490,public
+4,Jeonbuk National Univ. Station Area,35.8459,127.1295,landmark
+5,Nambu Market,35.8123,127.1457,landmark
+6,Jeonju Bus Terminal,35.8512,127.1278,station
+7,Jeonju World Cup Stadium,35.8400,127.1480,landmark
+8,Deokjin Park,35.8458,127.1502,park
+9,Gyeonggijeon Shrine,35.8146,127.1505,landmark
+10,Jeonju University Area,35.7958,127.1490,landmark
+11,Hyoja-dong Residential Area,35.8312,127.1095,residential
+12,Seonosong-dong Market Area,35.8203,127.1287,residential
+13,Songcheon-dong Area,35.8512,127.1278,residential
+14,Samcheon-dong Area,35.8420,127.1289,residential
+15,Inhu-dong Area,35.8478,127.1198,residential
