@@ -18,7 +18,7 @@ import pandas as pd
 # ─────────────────────────────────────────────
 # Configuration
 # ─────────────────────────────────────────────
-JEONJU_API_KEY = os.environ.get("JEONJU_CCTV_API_KEY", "")  # <-- put your key here, or set env var
+JEONJU_API_KEY = os.environ.get("JEONJU_CCTV_API_KEY", "5c5a632aed51ac4e4bdfe4a85a502f1d833540ddd091c6ea523794f28c735252") 
 BASE_URL = "http://openapi.jeonju.go.kr/rest/cctv/getCctvList"
 
 DEMO_CSV_PATH = "data/cctv_demo.csv"  # local fallback used when no API key is set
