@@ -1,6 +1,6 @@
 """
 Safe Route - Nighttime Safe Route Recommendation Service
-A Streamlit web application for a university course project
+A Streamlit web application for Chung-ang University College of Art & Technology Advanced Programming Solo Project "Safe Route"
 """
 
 import streamlit as st
